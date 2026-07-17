@@ -1,0 +1,12 @@
+agent-pet-studio
+Copyright 2026 agent-pet-studio contributors
+
+This is an unofficial community project. It is not affiliated with, endorsed by,
+or sponsored by OpenAI. Codex, ChatGPT, and related marks are the property of
+their respective owners.
+
+This repository interoperates with the hatch-pet workflow bundled with Codex,
+but does not redistribute that workflow or its implementation.
+
+Generated example artwork under examples/layue-didi is separately licensed
+under CC BY-NC 4.0. See ASSET_LICENSE.md.

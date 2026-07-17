@@ -1,0 +1,68 @@
+{
+  "case": "layue-didi",
+  "technical_id": "yinbao",
+  "sprite_version_number": 2,
+  "atlas": {
+    "format": "WEBP",
+    "mode": "RGBA",
+    "width": 1536,
+    "height": 2288,
+    "columns": 8,
+    "rows": 11,
+    "cell_width": 192,
+    "cell_height": 208
+  },
+  "standard_states": {
+    "idle": 6,
+    "running-right": 8,
+    "running-left": 8,
+    "waving": 4,
+    "jumping": 5,
+    "failed": 8,
+    "waiting": 6,
+    "running": 6,
+    "review": 6
+  },
+  "look_directions": 16,
+  "repairs": [
+    {
+      "area": "running-left",
+      "problem": "cropped frame, duplicate head, and overlapping fragments",
+      "resolution": "regenerated the complete eight-frame row"
+    },
+    {
+      "area": "look row containing 180 degrees",
+      "problem": "visible scale pop across 157.5 to 180 degrees",
+      "resolution": "regenerated the complete direction row"
+    }
+  ],
+  "transparency": {
+    "chroma_key": "#FF00FF",
+    "despill_algorithm": "edge-local-chroma-spill-suppression",
+    "changed_pixels": 107418,
+    "decontaminated_pixels": 96506,
+    "alpha_preserved": true,
+    "transparent_rgb_residue_pixels": 0
+  },
+  "direction_qa": {
+    "isolated_blind_reviewers": 3,
+    "axis_pairs": 14,
+    "majority_consensus_passed": true,
+    "labeled_direction_verdicts": {
+      "pass": 16,
+      "warning": 0,
+      "fail": 0
+    }
+  },
+  "final_validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "privacy": {
+    "raw_photos_included": false,
+    "session_logs_included": false,
+    "local_paths_included": false,
+    "account_information_included": false
+  }
+}
