@@ -1,12 +1,12 @@
 # agent-pet-studio
 
-> 把任何宠物变成 Codex 桌面搭子：一套与物种无关的制作指南、真实案例和 v2 成品校验工具。
+> 把你心爱的宠物，或者任何你喜欢的动物，变成 Codex 桌面搭子。
 
 ![不同身体结构的桌面宠物插画](assets/agent-pet-studio-hero.webp)
 
 [English](README.en.md) · [5 分钟快速开始](docs/zh/quickstart.md) · [腊月弟弟完整复盘](docs/zh/layue-didi-retrospective.md)
 
-`agent-pet-studio` 帮你把猫、狗、兔子、鹦鹉、乌龟、蜥蜴、蛇、鱼、昆虫，或者暂时说不准品种的宠物，做成 macOS Codex 桌面端里的动画搭子。
+`agent-pet-studio` 帮你把心爱的宠物，或者任何你喜欢的动物，做成一只会在 macOS Codex 里陪你工作、等你消息、偶尔卖萌捣乱的桌面宠物。
 
 它不是另一套宠物生成器，也不复制 OpenAI 内置的生成管线。普通用户用这里的身份档案模板与 Codex 内置 `hatch-pet`、`$imagegen` 对话；进阶用户用随仓库提供的 Python CLI 检查格式、透明度并生成可人工检查的预览。
 

@@ -1,12 +1,12 @@
 # agent-pet-studio
 
-> Turn any pet into a Codex desktop companion with a species-neutral guide, a real case study, and v2 package QA tools.
+> Turn a beloved pet—or any animal you love—into a Codex desktop companion.
 
 ![Desktop companions with different body structures](assets/agent-pet-studio-hero.webp)
 
 [简体中文](README.md) · [5-minute quick start](docs/en/quickstart.md) · [Full Layue Didi retrospective](docs/en/layue-didi-retrospective.md)
 
-`agent-pet-studio` helps you turn a cat, dog, rabbit, parrot, turtle, lizard, snake, fish, insect, or an animal whose exact species is unknown into an animated companion for the macOS Codex desktop app.
+`agent-pet-studio` helps you turn a beloved pet—or simply any animal you love—into a desktop companion that keeps you company while you work, waits for your next message, and occasionally causes a little mischief in the macOS Codex app.
 
 It is not a second pet generator and does not copy OpenAI's built-in generation pipeline. Non-technical users use the identity brief in this repository to work with Codex's built-in `hatch-pet` and `$imagegen`. Advanced users can validate the package, transparency, and human-review media with the included Python CLI.
 
