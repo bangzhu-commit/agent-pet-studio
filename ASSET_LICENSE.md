@@ -4,6 +4,13 @@
 
 The generated pet artwork under `examples/layue-didi/`—including `spritesheet.webp`, preview GIFs, the contact sheet, and the direction sheet—is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**.
 
+The same license also applies to derivatives of that artwork in:
+
+- `assets/agent-pet-studio-hero.webp`;
+- `assets/demo/layue-didi-break-reminder.gif`;
+- `assets/demo/layue-didi-break-reminder.mp4`;
+- `apps/AgentPetBreak/Sources/AgentPetBreak/Resources/spritesheet.webp`.
+
 License: https://creativecommons.org/licenses/by-nc/4.0/
 
 Attribution:
@@ -14,6 +21,4 @@ You may share and adapt these assets for non-commercial purposes when you provid
 
 The license does not cover the original reference photos. Those photos are private, are not included in this repository, and may not be redistributed.
 
-## Project hero
-
-`assets/agent-pet-studio-hero.webp` was generated specifically as documentation art for this repository and is licensed under Apache-2.0 together with the project documentation.
+The project code, prose, scripts, and documentation layout remain under Apache-2.0. That code license does not override the CC BY-NC 4.0 terms for the Layue Didi artwork listed above.

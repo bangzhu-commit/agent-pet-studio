@@ -2,13 +2,26 @@
 
 > Turn a beloved pet—or any animal you love—into a Codex desktop companion.
 
-![Desktop companions with different body structures](assets/agent-pet-studio-hero.webp)
+![Layue Didi running, jumping, waving, and waiting](assets/agent-pet-studio-hero.webp)
 
 [简体中文](README.md) · [5-minute quick start](docs/en/quickstart.md) · [Full Layue Didi retrospective](docs/en/layue-didi-retrospective.md)
 
 `agent-pet-studio` helps you turn a beloved pet—or simply any animal you love—into a desktop companion that keeps you company while you work, waits for your next message, and occasionally causes a little mischief in the macOS Codex app.
 
 It is not a second pet generator and does not copy OpenAI's built-in generation pipeline. Non-technical users use the identity brief in this repository to work with Codex's built-in `hatch-pet` and `$imagegen`. Advanced users can validate the package, transparency, and human-review media with the included Python CLI.
+
+## New: a playful break interruption every 40 minutes
+
+![Layue Didi 40-minute break reminder concept demo](assets/demo/layue-didi-break-reminder.gif)
+
+The repository now includes [`AgentPetBreak`](apps/AgentPetBreak), a working macOS menu bar app. Every 40 minutes by default, Layue Didi runs in from the bottom of the current display, jumps, raises a paw, and asks whether you want a five-minute break. With no interaction, the scene leaves automatically within 17.5 seconds.
+
+- It does not modify Codex or pause any Codex task.
+- The running animation is click-through; only the reminder card accepts clicks.
+- It requests no Accessibility, Screen Recording, or Input Monitoring permission.
+- The interval can be set to 20, 40, or 60 minutes, with snooze, pause, and “quiet for today” actions.
+
+[View the runnable source and instructions](apps/AgentPetBreak/README.en.md) · [Download the higher-quality MP4 demo](assets/demo/layue-didi-break-reminder.mp4)
 
 ## Shortest path
 
@@ -105,6 +118,6 @@ The repository does not contain the seven original photos, session logs, email d
 
 - Code and documentation: [Apache License 2.0](LICENSE).
 - Generated Layue Didi art: [CC BY-NC 4.0](ASSET_LICENSE.md), non-commercial use only.
-- The project hero is project documentation art and is available under Apache-2.0.
+- The project hero, demo GIF/MP4, and the sprite bundled with `AgentPetBreak` all use generated Layue Didi art and are therefore also licensed under CC BY-NC 4.0.
 - This is an unofficial community project. It is not affiliated with, endorsed by, or sponsored by OpenAI. Codex, ChatGPT, and related marks belong to their respective owners.
 - This repository does not redistribute OpenAI's built-in `hatch-pet` implementation. Follow the workflow and format bundled with your installed Codex version.

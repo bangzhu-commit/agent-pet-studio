@@ -2,13 +2,26 @@
 
 > 把你心爱的宠物，或者任何你喜欢的动物，变成 Codex 桌面搭子。
 
-![不同身体结构的桌面宠物插画](assets/agent-pet-studio-hero.webp)
+![腊月弟弟跑动、跳跃、抬爪和等待的四组动作](assets/agent-pet-studio-hero.webp)
 
 [English](README.en.md) · [5 分钟快速开始](docs/zh/quickstart.md) · [腊月弟弟完整复盘](docs/zh/layue-didi-retrospective.md)
 
 `agent-pet-studio` 帮你把心爱的宠物，或者任何你喜欢的动物，做成一只会在 macOS Codex 里陪你工作、等你消息、偶尔卖萌捣乱的桌面宠物。
 
 它不是另一套宠物生成器，也不复制 OpenAI 内置的生成管线。普通用户用这里的身份档案模板与 Codex 内置 `hatch-pet`、`$imagegen` 对话；进阶用户用随仓库提供的 Python CLI 检查格式、透明度并生成可人工检查的预览。
+
+## 新增：每40分钟来捣乱一下
+
+![腊月弟弟40分钟休息提醒概念演示](assets/demo/layue-didi-break-reminder.gif)
+
+仓库现在包含一个真正可运行的 macOS 菜单栏小应用 [`AgentPetBreak`](apps/AgentPetBreak)。默认每40分钟，腊月弟弟会从当前显示器底部跑进来、跳一下、抬爪捣乱，然后问你要不要休息5分钟；如果没有操作，它会在17.5秒内自动离开。
+
+- 不修改 Codex，也不会暂停正在运行的 Codex 任务；
+- 跑动期间穿透鼠标，只有提醒卡片出现时才接收点击；
+- 不申请辅助功能、屏幕录制或输入监控权限；
+- 可切换20、40或60分钟，支持稍后5分钟、暂停和“今天先别闹”。
+
+[查看可运行源码与使用方法](apps/AgentPetBreak) · [下载高清 MP4 演示](assets/demo/layue-didi-break-reminder.mp4)
 
 ## 最短路径
 
@@ -105,6 +118,6 @@ Codex 需要固定的 9 组动画状态与 16 个观察方向，但宠物不需�
 
 - 代码与文档使用 [Apache License 2.0](LICENSE)。
 - “腊月弟弟”生成美术使用 [CC BY-NC 4.0](ASSET_LICENSE.md)，不得用于商业用途。
-- 项目封面为本项目生成的说明性美术，使用 Apache-2.0。
+- 项目封面、演示 GIF/MP4 和 `AgentPetBreak` 内置精灵图均使用“腊月弟弟”生成美术，因此同样采用 CC BY-NC 4.0。
 - 本项目是非官方社区项目，与 OpenAI 没有隶属、背书或合作关系。Codex、ChatGPT 和相关商标归其权利人所有。
 - 本仓库不分发 OpenAI 内置 `hatch-pet` 的实现；使用时以你本机 Codex 版本内置的工作流与规格为准。
