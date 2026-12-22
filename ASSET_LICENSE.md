@@ -21,4 +21,4 @@ You may share and adapt these assets for non-commercial purposes when you provid
 
 The license does not cover the original reference photos. Those photos are private, are not included in this repository, and may not be redistributed.
 
-The project code, prose, scripts, and documentation layout remain under Apache-2.0. That code license does not override the CC BY-NC 4.0 terms for the Layue Didi artwork listed above.
+The project's original code, prose, scripts, and documentation layout are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). That code license does not override the CC BY-NC 4.0 terms for the Layue Didi artwork listed above.

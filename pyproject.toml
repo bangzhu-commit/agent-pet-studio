@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "A species-neutral guide and QA toolkit for Codex desktop pets."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = { file = "LICENSE" }
 authors = [
   { name = "Agent Pet Studio contributors" },
 ]
@@ -18,7 +18,6 @@ dependencies = [
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: MacOS X",
-  "License :: OSI Approved :: Apache Software License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",

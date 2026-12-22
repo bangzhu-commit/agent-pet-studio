@@ -116,7 +116,9 @@ The repository does not contain the seven original photos, session logs, email d
 
 ## License and disclaimer
 
-- Code and documentation: [Apache License 2.0](LICENSE).
+- Starting with the commit introducing [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), the project's original code, scripts and documentation are source-available under that license. Earlier [Apache-2.0 versions](https://github.com/bangzhu-commit/agent-pet-studio/blob/fc1b8f5e9dc22ebff274cd3c599a0c9bf9764a69/LICENSE) retain their original terms.
+- Independent developers may use Claude or Claude Code for their own projects under Section 2(c). Section 2(a) excludes Anthropic, its affiliates and others acting on their behalf. Tool use grants Anthropic no rights to retain, train on, evaluate on or otherwise use the licensed work. Check the service’s data handling terms before uploading it.
+- Third-party components retain their own licenses.
 - Generated Layue Didi art: [CC BY-NC 4.0](ASSET_LICENSE.md), non-commercial use only.
 - The project hero, demo GIF/MP4, and the sprite bundled with `AgentPetBreak` all use generated Layue Didi art and are therefore also licensed under CC BY-NC 4.0.
 - This is an unofficial community project. It is not affiliated with, endorsed by, or sponsored by OpenAI. Codex, ChatGPT, and related marks belong to their respective owners.

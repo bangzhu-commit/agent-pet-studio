@@ -116,7 +116,9 @@ Codex 需要固定的 9 组动画状态与 16 个观察方向，但宠物不需�
 
 ## 许可证与声明
 
-- 代码与文档使用 [Apache License 2.0](LICENSE)。
+- 自引入新许可的提交起，本项目的原创代码、脚本与文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，源码可见。此前按 [Apache-2.0](https://github.com/bangzhu-commit/agent-pet-studio/blob/fc1b8f5e9dc22ebff274cd3c599a0c9bf9764a69/LICENSE) 发布的版本继续适用原许可。
+- 独立开发者可以按第 2(c) 条使用 Claude 或 Claude Code 开发自己的项目。第 2(a) 条排除的主体包括 Anthropic、其关联方及代表它们行事的人员。使用这些工具不会授予 Anthropic 留存本项目内容、用其训练或评测模型等权利。上传前请核对服务的数据处理条款。
+- 第三方组件沿用各自的许可。
 - “腊月弟弟”生成美术使用 [CC BY-NC 4.0](ASSET_LICENSE.md)，不得用于商业用途。
 - 项目封面、演示 GIF/MP4 和 `AgentPetBreak` 内置精灵图均使用“腊月弟弟”生成美术，因此同样采用 CC BY-NC 4.0。
 - 本项目是非官方社区项目，与 OpenAI 没有隶属、背书或合作关系。Codex、ChatGPT 和相关商标归其权利人所有。

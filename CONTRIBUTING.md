@@ -16,4 +16,4 @@ Before opening a pull request:
 
 5. Describe which kinds of body structures your change was tested against. A “pet” must not be assumed to be a mammal or a four-legged animal.
 
-Code and documentation contributions are accepted under Apache-2.0. New example art must state its own license and provenance.
+Please ensure you have the right to contribute code and documentation under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Independent developers may use Claude for their own projects under Section 2(c). New example art must state its own license and provenance.
